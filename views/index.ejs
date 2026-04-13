@@ -24,6 +24,9 @@
                 <form method="post" action="http://localhost:8080/chats/<%=chat._id%>?_method=DELETE">
                     <button>DELETE</button>
                 </form>
+                <form method="get" action="http://localhost:8080/chats/<%=chat._id%>">
+                    <button>show</button>
+                </form>
             </div>
             <p><b><i>Recieved By <%= chat.to%> </i></b></p>
             <hr />
